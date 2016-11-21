@@ -45,4 +45,10 @@ fetch(url).then(res => res.text()).then(res => {
         if (a[i].href && a[i].href.match(/acgvideo\.com.+rate=[0-9]+/) && array.indexOf(a.href) < 0) array.push(a[i].href);
     array.length > 0 ? callback(array) : callback(false);
 });
-``
+```
+###bilibilijj.com
+limits: `sometimes cannot be real urls`
+```js
+var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
+callback(url);
+```
