@@ -1,4 +1,22 @@
 See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full Changelog
+0.8.16.5-hd-beta4:
+-
+- [general] dealing with bad network conditions
+ 	- [flv] retry on /rate=10$/ https://github.com/myfreeer/bilibili-helper/commit/9e6634be728fafa97aa09199f7ecf1e3229255a7 https://github.com/myfreeer/bilibili-helper/commit/b623abe638578b9fe9312689b27a65eaab7db4e7
+	- [flv] retry when received nothing https://github.com/myfreeer/bilibili-helper/commit/8e269823e8e90d47414efbaa1c078f16199fdeb9
+- [general] improvments
+	- [general] https support https://github.com/myfreeer/bilibili-helper/commit/9898294a47c0dff774ea602e7ac5d2ee1fcf6c33
+	- [bilibili_injected.js] video rotation https://github.com/myfreeer/bilibili-helper/commit/0eb412e44dc5d908b13562369d9d78ff943f1182  https://github.com/myfreeer/bilibili-helper/commit/df32b66acfea860add4753aec964dab9c94dff14
+	- [bilibili_injected.js] mirroring video https://github.com/myfreeer/bilibili-helper/commit/0eb412e44dc5d908b13562369d9d78ff943f1182
+	- [bilibili_injected.js] get real video size https://github.com/myfreeer/bilibili-helper/commit/0eb412e44dc5d908b13562369d9d78ff943f1182
+	- [bilibili_injected.js] better player switcher https://github.com/myfreeer/bilibili-helper/commit/d07839380fd5176b72dc9801c255bc14dbd642e5
+-  [general] bug fix
+	- [background.js] fix cors https://github.com/myfreeer/bilibili-helper/commit/2fc01bcf13eb83265401a3c0f2354d06cbb37517
+	- [flv] better loop fix https://github.com/myfreeer/bilibili-helper/commit/e7decf5cdd3ea590dd1d84bc9682d102970fd233 https://github.com/myfreeer/bilibili-helper/commit/22b64dfddb64315eb63b86d0a56cf13c7335f5e6
+	- [html5] fix low-res mp4 https://github.com/myfreeer/bilibili-helper/commit/adba4ba7f8eaa520a2f44b0be15064e7dd5209bf https://github.com/myfreeer/bilibili-helper/commit/0025b687c36358bcf558d1a45a148ac328f15e12 https://github.com/myfreeer/bilibili-helper/commit/73e568447d43f4e5885e226bbd5f3cf2d04fe999
+	- [html5] fix official html5 player https://github.com/myfreeer/bilibili-helper/commit/fbe5d6401b3018db097fab60c3221db989222dbe
+	- [flv] fix link replace https://github.com/myfreeer/bilibili-helper/commit/6feb3d6edfe7eee2d1e9a87f0d74d0a15cce3f57
+
 ##0.8.16.5-hd-beta3:
 - [general] dealing with bad network conditions
 	- [bilibili_injected.js] retry on error https://github.com/myfreeer/bilibili-helper/commit/87a29e0cad3cf34c239626d10c156837b1dd766b
@@ -21,6 +39,7 @@ See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full C
 	- [flv] go back to mp4 on sourceBuffer error  https://github.com/myfreeer/bilibili-helper/commit/8bfd6567249d87bc7ab3a86ffb588dfaa5ff5f5f
 	- [bilibili_injected.js] comment user query fix  https://github.com/myfreeer/bilibili-helper/commit/e886b7821c40375127f3a62f804264ca92d81ea3
 	- [flv] bug fix https://github.com/myfreeer/bilibili-helper/commit/1d4f6f454dc51e2058cc94fcbc8435000b93ca12 https://github.com/myfreeer/bilibili-helper/commit/855800ae120f7840a0d54f069594d1564a777936
+
 ##0.8.16.5-hd-beta2:
 - [general] dealing with bad network conditions
 	- [flv] better xhr timeout (assuming the network speed is faster than 256kbps, https://github.com/myfreeer/bilibili-helper/commit/75be76a9c30e4a62341e3ef8d4afd6ba03cf6f31 https://github.com/myfreeer/bilibili-helper/commit/f20ec34cdff72c998da369bee245d88ec81920fd https://github.com/myfreeer/bilibili-helper/commit/a04236269dccbecdbe8f4c628f83e797a82f5007 ) 
@@ -36,98 +55,75 @@ See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full C
 	- [download] try to use the same link as playback (https://github.com/myfreeer/bilibili-helper/commit/68216a6306dc1c6e060b1ea38149a773c2d53730)
 	- [bilibili_injected.js] change document.title for compatibility with 3rd-party download tools (https://github.com/myfreeer/bilibili-helper/commit/87427f921ce1c0410a1aa65558ccb3d0d00973b8)
 - [html5] better textShadow for comments (https://github.com/myfreeer/bilibili-helper/commit/c74fc3fcc7a09eb44b867a73e349624f2750ea95)
+
 ##0.8.16.5-hd-beta:
-support of [official html5 player](http://www.bilibili.com/html/help.html#p) (https://github.com/myfreeer/bilibili-helper/commit/36a9abb9ecb193aba695b8ab12c7f5830bcc0ca8 https://github.com/myfreeer/bilibili-helper/commit/33386e016b9f04c06d79f7fc9ef974277a462e07)
-
-can [adjust playback speed](http://www.w3school.com.cn/tags/av_prop_playbackrate.asp) for html5 player (https://github.com/myfreeer/bilibili-helper/commit/c8d617c7529d219e515dde76ff28d0d28db84759)
-
-go back to mp4 when flv is not available (https://github.com/myfreeer/bilibili-helper/commit/1864da2578de85f825583253560123528bf71dc3)
-
-fix some trimmed mode 7 comments (https://github.com/myfreeer/CommentCoreLibrary/commit/f2a6aa945774e7f23a86d4aa6ca1392c6c241bf3)
-
-fix in bad network condition (not slow network) (https://github.com/myfreeer/mama-hd/commit/249ee9ee266558c0781a2f33e6f88e0abe7cb479)
-
-code clean & format
+- support of [official html5 player](http://www.bilibili.com/html/help.html#p) (https://github.com/myfreeer/bilibili-helper/commit/36a9abb9ecb193aba695b8ab12c7f5830bcc0ca8 https://github.com/myfreeer/bilibili-helper/commit/33386e016b9f04c06d79f7fc9ef974277a462e07)
+- can [adjust playback speed](http://www.w3school.com.cn/tags/av_prop_playbackrate.asp) for html5 player (https://github.com/myfreeer/bilibili-helper/commit/c8d617c7529d219e515dde76ff28d0d28db84759)
+- go back to mp4 when flv is not available (https://github.com/myfreeer/bilibili-helper/commit/1864da2578de85f825583253560123528bf71dc3)
+- fix some trimmed mode 7 comments (https://github.com/myfreeer/CommentCoreLibrary/commit/f2a6aa945774e7f23a86d4aa6ca1392c6c241bf3)
+- fix in bad network condition (not slow network) (https://github.com/myfreeer/mama-hd/commit/249ee9ee266558c0781a2f33e6f88e0abe7cb479)
+- code clean & format
 
 ##0.8.16.5-hd:
-hd flv support(see [hd](https://github.com/myfreeer/bilibili-helper/tree/hd) branch and [mama-hd](https://github.com/nareix/mama-hd) project)
-
-low-res mp4 support
+- hd flv support(see [hd](https://github.com/myfreeer/bilibili-helper/tree/hd) branch and [mama-hd](https://github.com/nareix/mama-hd) project)
+- low-res mp4 support
 
 ##0.8.16.5:
-size reduce
-
-bug fixes
-
-continue if comment filter fails
-
-separate live scripts to have better performance
-
-wait longer for generated pages
-
-another appsec for flv download (by you-get)
+- size reduce
+- bug fixes
+- continue if comment filter fails
+- separate live scripts to have better performance
+- wait longer for generated pages
+- another appsec for flv download (from [you-get](https://github.com/soimort/you-get))
 
 ##0.8.16.5-preview3:
-go back to swf player when fails to get cid
-
-added opinion to load xml from custom url
-
-some ui changes with sweetalert
-
-optimized code
+- go back to swf player when fails to get cid 
+- added opinion to load xml from custom url
+- some ui changes with sweetalert
+- optimized code
 
 ##0.8.16.5-preview2:
-updated ABPlayer
-
-file name changes
-
-optimized live.css
-
+- updated [ABPlayer](https://github.com/jabbany/ABPlayerHTML5)
+- file name changes
+- optimized live.css
+ 
 ##0.8.16.5-preview:
-optimized options.html for low-resolution screens
-
-added comment filter by ilufang
-
-minified all images using Leanify
-
-minor change that may make the html5 video load faster
+- optimized options.html for low-resolution screens
+- added [comment filter](https://github.com/zacyu/bilibili-helper/pull/231) by [ilufang](https://github.com/ilufang)
+- minified all images using [Leanify](https://github.com/JayXon/Leanify)
+- [minor change](https://github.com/myfreeer/bilibili-helper/commit/481484f02289fe0810ee24a1044c8296910c8de3#diff-f9b12bd72f40c9b8ed144484f0f12a5fR256) that may make the html5 video load faster
 
 ##0.8.16.4-fix2:
-supports new version of favlist 
-
-using dev-cssonly branch of CommentCoreLibrary for better animation and lower cpu cost
-
-new style of template.html
-
-text-shadow added for comments
-
-go back to swf player if video resolving fails
-
-get back audio extract using bilibilijj [UNSTABLE FEATURE]
-
-add cover download feature
+- supports new version of favlist 
+- using [dev-cssonly](https://github.com/jabbany/CommentCoreLibrary/tree/dev-cssonly) branch of [CommentCoreLibrary](https://github.com/jabbany/CommentCoreLibrary) for better animation and lower cpu cost
+- new style of template.html
+- text-shadow added for comments
+- go back to swf player if video resolving fails
+- get back audio extract using bilibilijj **[UNSTABLE FEATURE]**
+- add cover download feature
 
 ##0.8.16.4-fix:
-fix 2 known bugs since last pre-release
+- fix 2 known bugs since last pre-release
 
 ##0.8.16.4:
-fix interface.bilibili.com/playurl checksum error
+- fix interface.bilibili.com/playurl checksum error
+- synced to newest code from https://github.com/zacyu/bilibili-helper
 
-synced to newest code from https://github.com/zacyu/bilibili-helper
+##0.8.15.3:
+- get back checkDynamic (cookies permission required, disabled by default)
+- fix comment user query
+- synced to newest code
+- back to regular version (re-install required)
 
-##v0.8.15.3:
-get back checkDynamic (cookies permission required, disabled by default)
+##0.8.14:
+- fix live issues
+- size reduced (using Leanify)
+- firefox 48 WebExtension compatible by [SquallATF](https://github.com/SquallATF)
 
-fix comment user query
-
-synced to newest code
-
-back to regular version (re-install required)
-
-##v0.8.14:
-fix live issues
-
-size reduced (using Leanify)
-
-firefox 48 WebExtension compatible
-
+##Ealier:
+- delay load ass for better performance 
+- fix bug with not standardized XML
+- completely remove analytics code
+- remove auto-update feature
+- remove contextMenus
+- reduce permissions
