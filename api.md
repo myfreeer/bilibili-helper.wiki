@@ -47,7 +47,7 @@ fetch(url).then(res => res.text()).then(res => {
 });
 ```
 ###bilibilijj.com
-limits: `sometimes cannot be real urls`
+limits: `sometimes cannot be real urls`, `rate=210`
 ```js
 var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
 callback(url);
