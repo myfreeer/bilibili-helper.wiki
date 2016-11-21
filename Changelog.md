@@ -103,7 +103,7 @@ See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full C
 - add cover download feature
 
 ##0.8.16.4-fix:
-- fix 2 known bugs since last pre-release
+- fix opinion dlquality fails and some bangumi
 
 ##0.8.16.4:
 - fix interface.bilibili.com/playurl checksum error
