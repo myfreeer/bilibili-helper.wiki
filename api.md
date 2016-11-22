@@ -46,6 +46,14 @@ fetch(url).then(res => res.text()).then(res => {
     array.length > 0 ? callback(array) : callback(false);
 });
 ```
+###DPlayer(api.prprpr.me)
+limits:`rate=80`, `only mp4 available`
+```js
+//note: requests with aid can get only the first page
+var url = cid ? 'https://api.prprpr.me/dplayer/video/bilibili?cid=' + cid : 'https://api.prprpr.me/dplayer/video/bilibili?aid=' + avid
+//var type = 'json';
+fetch(url).then(res => res.json().then(json => callback(json));
+```
 ###bilibilijj.com
 limits: `sometimes cannot be real urls`, `rate=210`
 ```js
