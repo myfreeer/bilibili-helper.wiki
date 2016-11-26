@@ -1,4 +1,21 @@
 See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full Changelog
+0.8.16.16-hd-dev
+---
+-	sync to https://github.com/zacyu/bilibili-helper/commit/5571f60490905e9e77dd9bafb16e2e6d7a53a818
+- [general] improvements
+ - [bilibili_injected.js] better html5 load https://github.com/myfreeer/bilibili-helper/commit/da8aba299c12a26e10b171720bf12df604e6d59f
+ - [bilibili_injected.js] fix comment sender query for xml with incorrect format https://github.com/myfreeer/bilibili-helper/commit/da8aba299c12a26e10b171720bf12df604e6d59f
+ - [bilibili_injected.js] improve user query https://github.com/myfreeer/bilibili-helper/commit/4452b46f1be6886f49730dfe6b213e0ce8070650
+ - [bilibili_injected.js]get local mid  https://github.com/myfreeer/bilibili-helper/commit/7af5b291a08589b710b562f418e07710b79be6cc
+ - [bilibili_injected.js] add sessionStorage for user hash	https://github.com/myfreeer/bilibili-helper/commit/582dcc7c072a1f11ea8a2a6bbd3580e51ae22b98
+ - [ABPlayer] remove the XML invalid characters https://github.com/myfreeer/bilibili-helper/commit/0f14397a66475c6d6abbd3df2b0f993dccf645d4
+ - [background.js] less web request https://github.com/myfreeer/bilibili-helper/commit/da8aba299c12a26e10b171720bf12df604e6d59f
+ - [general] better support for iframes https://github.com/myfreeer/bilibili-helper/commit/0602ea72a44eb90488aadb2cf85afee86df2957b
+ - [ABPlayer] better fullscreen support https://github.com/myfreeer/bilibili-helper/commit/d27a5eb30de6e9fbff7e16b0cbf70f5dafa8118a
+ - [manifest.json] change content_scripts https://github.com/myfreeer/bilibili-helper/commit/6e4a6e0cf03692f9227b587c167df71c5167e258
+- [flv] fix some bangumi https://github.com/myfreeer/bilibili-helper/commit/da8aba299c12a26e10b171720bf12df604e6d59f
+- size reduce https://github.com/myfreeer/bilibili-helper/commit/5bfa6749dfb094d69af8fa29af2869b8dbbf77f4
+
 0.8.16.5-hd-beta4:
 -
 - [general] dealing with bad network conditions
