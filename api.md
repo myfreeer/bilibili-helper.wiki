@@ -55,8 +55,28 @@ var url = cid ? 'https://api.prprpr.me/dplayer/video/bilibili?cid=' + cid : 'htt
 fetch(url).then(res => res.json().then(json => callback(json));
 ```
 ###bilibilijj.com
-limits: `sometimes cannot be real urls`, `rate=210`
+limits: `sometimes may not be real urls`, `rate=210`
 ```js
+//direct url (cid required)
 var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
 callback(url);
+```
+```js
+//batch method (avid required)
+var url = 'http://www.bilibilijj.com/video/av' + avid;
+//var type = 'html';
+fetch(url).then(res => res.text()).then(res => {
+    let parser = new DOMParser();
+    let htmlres = parser.parseFromString(res, 'text/html');
+    let xml = [],
+        mp4 = [];
+    document.querySelectorAll('a[href*=xml]').forEach(a => xml.push(a));
+    document.querySelectorAll('a[href*=mp4]').forEach(a => mp4.push(a));
+    xml = xml.join('\n').split('\n');
+    mp4 = mp4.join('\n').split('\n').map(a => a + "/www.bilibilijj.com.mp4?mp3=true");
+    if (typeof callback == "function") callback({
+        'xml': xml,
+        'mp4': mp4
+    });
+});
 ```
