@@ -56,11 +56,13 @@ fetch(url).then(res => res.json().then(json => callback(json));
 ```
 ###bilibilijj.com
 limits: `sometimes may not be real urls`, `rate=210`
+####direct url (cid required)
 ```js
 //direct url (cid required)
 var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
 callback(url);
 ```
+####batch method (avid required)
 ```js
 //batch method (avid required)
 var url = 'http://www.bilibilijj.com/video/av' + avid;
