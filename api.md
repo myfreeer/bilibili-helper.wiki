@@ -23,6 +23,17 @@ fetch(url).then(res => res.json().then(json => callback(json)));
 
 Third-party apis
 ---
+###biliplus.com
+```js
+//info
+//var url_info = 'https://www.biliplus.com/api/view?id=' + avid + '&update=1'
+var url_info = 'https://www.biliplus.com/api/view?id=' + avid
+//downlink
+//var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
+var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
+//var type = 'json';
+fetch(url).then(res => res.json().then(json => callback(json)));
+```
 ###kanbilibili.com
 limits: `only mp4 available`
 ```js
