@@ -9,7 +9,7 @@ var appkey = '0000000000000000';
 var type = "&type=flv";
 var url = "http://interface.bilibili.com/playurl?platform=bilihelper&otype=json&appkey=" + appkey + "&cid=" + cid + "&quality=3" + type;
 //var type = 'json';
-fetch(url).then(res => res.json().then(json => callback(json));
+fetch(url).then(res => res.json().then(json => callback(json)));
 ```
 ###low-res api
 limits: `only low resolution available`
@@ -18,7 +18,7 @@ var token = document.body.innerHTML.match(/token[ =]+[\'\"]([0-9a-f]+)[\'\"\;]+/
 var page = location.href.match(/video\/av(\d+)\/index_(\d+).html/) ? "1" : location.href.match(/video\/av(\d+)\/index_(\d+).html/)[2];
 var url = 'http://api.bilibili.com/playurl?&aid=' + location.href.match(/video\/av(\d+)/)[1] + '&page=' + request.pg + '&platform=html5&token=' + token;
 //var type = 'json';
-fetch(url).then(res => res.json().then(json => callback(json));
+fetch(url).then(res => res.json().then(json => callback(json)));
 ```
 
 Third-party apis
@@ -28,7 +28,7 @@ limits: `only mp4 available`
 ```js
 var url = 'http://www.kanbilibili.com/api/video/' + avid + '/download?cid=' + cid;
 //var type = 'json';
-fetch(url).then(res => res.json().then(json => callback(json));
+fetch(url).then(res => res.json().then(json => callback(json)));
 ```
 ###flvcd.com
 limits: `rate=80`, `not available for some videos`
@@ -43,7 +43,7 @@ fetch(url).then(res => res.text()).then(res => {
         a = htmlres.getElementsByTagName('a');
     for (let i in a)
         if (a[i].href && a[i].href.match(/acgvideo\.com.+rate=[0-9]+/) && array.indexOf(a.href) < 0) array.push(a[i].href);
-    array.length > 0 ? callback(array) : callback(false);
+    return array.length > 0 ? callback(array) : callback(false);
 });
 ```
 ###DPlayer(api.prprpr.me)
@@ -52,17 +52,17 @@ limits:`rate=80`, `only mp4 available`
 //note: requests with aid can get only the first page
 var url = cid ? 'https://api.prprpr.me/dplayer/video/bilibili?cid=' + cid : 'https://api.prprpr.me/dplayer/video/bilibili?aid=' + avid
 //var type = 'json';
-fetch(url).then(res => res.json().then(json => callback(json));
+fetch(url).then(res => res.json().then(json => callback(json)));
 ```
 ###bilibilijj.com
 limits: `sometimes may not be real urls`, `rate=210`
-####direct url (cid required)
+####bilibilijj direct url (cid required)
 ```js
 //direct url (cid required)
 var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
 callback(url);
 ```
-####batch method (avid required)
+####bilibilijj batch method (avid required)
 ```js
 //batch method (avid required)
 var url = 'http://www.bilibilijj.com/video/av' + avid;
