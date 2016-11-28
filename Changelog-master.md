@@ -1,7 +1,7 @@
 0.8.16.16-dev:
 ---
-- [general] sync to hd branch **without flv** https://github.com/myfreeer/bilibili-helper/commit/1b8c37926a7c46d3319ab4d615dc0edd518f1c18
-- sync to version 0.8.16.16 by jjj201200 https://github.com/myfreeer/bilibili-helper/commit/01672703780aebc3eb986c2407a4d96646a16525
+- [general] sync to hd branch **without flv** [`1b8c37`](https://github.com/myfreeer/bilibili-helper/commit/1b8c37926a7c46d3319ab4d615dc0edd518f1c18)
+- sync to version 0.8.16.16 by jjj201200 [`016727`](https://github.com/myfreeer/bilibili-helper/commit/01672703780aebc3eb986c2407a4d96646a16525)
 
 ##0.8.16.5:
 - size reduce
