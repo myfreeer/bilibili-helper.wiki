@@ -28,6 +28,9 @@ Third-party apis
 //info
 //var url_info = 'https://www.biliplus.com/api/view?id=' + avid + '&update=1'
 var url_info = 'https://www.biliplus.com/api/view?id=' + avid
+//type:json
+//can extract cids of deleted video
+
 //downlink
 //var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
 var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
@@ -37,6 +40,10 @@ fetch(url).then(res => res.json().then(json => callback(json)));
 ###kanbilibili.com
 limits: `only mp4 available`
 ```js
+//info
+var info_url = 'http://kanbilibili.com/api/video/'+avid;
+
+//download
 var url = 'http://www.kanbilibili.com/api/video/' + avid + '/download?cid=' + cid;
 //var type = 'json';
 fetch(url).then(res => res.json().then(json => callback(json)));
@@ -67,6 +74,12 @@ fetch(url).then(res => res.json().then(json => callback(json)));
 ```
 ###bilibilijj.com
 limits: `sometimes may not be real urls`, `rate=210`
+```js
+//info
+var info_url='http://www.bilibilijj.com/Api/AvToCid/'+avid;
+//type:json
+//can extract cids of deleted video
+```
 ####bilibilijj direct url (cid required)
 ```js
 //direct url (cid required)
