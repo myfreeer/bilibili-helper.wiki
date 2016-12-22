@@ -24,18 +24,28 @@ fetch(url).then(res => res.json().then(json => callback(json)));
 Third-party apis
 ---
 ###biliplus.com
+reserve proxy: `biliplus.ipcjsdev.tk`
 ```js
 //info
 //var url_info = 'https://www.biliplus.com/api/view?id=' + avid + '&update=1'
 var url_info = 'https://www.biliplus.com/api/view?id=' + avid
 //type:json
 //can extract cids of deleted video
-
+//same format as bilibili api
 //downlink
 //var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
-var url = https://www.biliplus.com/api/geturl?update=1&bangumi=0&av=2699071&page=1
+var url = 'https://www.biliplus.com/api/geturl?update=1&bangumi=0&av='+avid+'&page='+page
 //var type = 'json';
 fetch(url).then(res => res.json().then(json => callback(json)));
+
+//downlink(xml)
+var url = 'https://www.biliplus.com/BPplayurl.php?cid='+cid+'&player=1'
+//var type='xml';
+//same format as bilibili api
+
+//downlink(json)
+var url = 'https://www.biliplus.com/BPplayurl.php?cid='+cid+'&player=1&otype=json';
+//same format as bilibili api
 ```
 ###kanbilibili.com
 limits: `only mp4 available`
@@ -71,6 +81,7 @@ limits:`rate=80`, `only mp4 available`
 var url = cid ? 'https://api.prprpr.me/dplayer/video/bilibili?cid=' + cid : 'https://api.prprpr.me/dplayer/video/bilibili?aid=' + avid
 //var type = 'json';
 fetch(url).then(res => res.json().then(json => callback(json)));
+//same format as bilibili api
 ```
 ###bilibilijj.com
 limits: `sometimes may not be real urls`, `rate=210`
