@@ -1,6 +1,7 @@
 bilibili apis
 ---
-###bilihelper api
+
+### bilihelper api
 limits: `rate=10`
 ```js
 //var appkey = '95acd7f6cc3392f3';
@@ -11,7 +12,8 @@ var url = "http://interface.bilibili.com/playurl?platform=bilihelper&otype=json&
 //var type = 'json';
 fetch(url).then(res => res.json().then(json => callback(json)));
 ```
-###low-res api
+
+### low-res api
 limits: `only low resolution available`
 ```js
 var token = document.body.innerHTML.match(/token[ =]+[\'\"]([0-9a-f]+)[\'\"\;]+/)[1];
@@ -23,7 +25,8 @@ fetch(url).then(res => res.json().then(json => callback(json)));
 
 Third-party apis
 ---
-###biliplus.com
+
+### biliplus.com
 reserve proxy: `biliplus.ipcjsdev.tk`
 ```js
 //info
@@ -47,7 +50,8 @@ var url = 'https://www.biliplus.com/BPplayurl.php?cid='+cid+'&player=1'
 var url = 'https://www.biliplus.com/BPplayurl.php?cid='+cid+'&player=1&otype=json';
 //same format as bilibili api
 ```
-###kanbilibili.com
+
+### kanbilibili.com
 limits: `only mp4 available`
 ```js
 //info
@@ -58,7 +62,8 @@ var url = 'http://www.kanbilibili.com/api/video/' + avid + '/download?cid=' + ci
 //var type = 'json';
 fetch(url).then(res => res.json().then(json => callback(json)));
 ```
-###flvcd.com
+
+### flvcd.com
 limits: `rate=80`, `not available for some videos`
 ```js
 var format = "super" || "high" || "fluent";
@@ -74,7 +79,8 @@ fetch(url).then(res => res.text()).then(res => {
     return array.length > 0 ? callback(array) : callback(false);
 });
 ```
-###DPlayer(api.prprpr.me)
+
+### DPlayer(api.prprpr.me)
 limits:`rate=80`, `only mp4 available`
 ```js
 //note: requests with aid can get only the first page
@@ -83,7 +89,8 @@ var url = cid ? 'https://api.prprpr.me/dplayer/video/bilibili?cid=' + cid : 'htt
 fetch(url).then(res => res.json().then(json => callback(json)));
 //same format as bilibili api
 ```
-###bilibilijj.com
+
+### bilibilijj.com
 limits: `sometimes may not be real urls`, `rate=210`
 ```js
 //info
@@ -91,13 +98,15 @@ var info_url='http://www.bilibilijj.com/Api/AvToCid/'+avid;
 //type:json
 //can extract cids of deleted video
 ```
-####bilibilijj direct url (cid required)
+
+#### bilibilijj direct url (cid required)
 ```js
 //direct url (cid required)
 var url = 'http://www.bilibilijj.com/Files/DownLoad/' + cid + '.mp4/www.bilibilijj.com.mp4?mp3=true';
 callback(url);
 ```
-####bilibilijj batch method (avid required)
+
+#### bilibilijj batch method (avid required)
 ```js
 //batch method (avid required)
 var url = 'http://www.bilibilijj.com/video/av' + avid;
