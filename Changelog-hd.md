@@ -1,5 +1,29 @@
 See [commits](https://github.com/myfreeer/bilibili-helper/commits/hd) for full Changelog
 
+reinstall it on options error
+use [enableallExtensions](https://github.com/myfreeer/enableallExtensions) on auto-disabling by chrome
+HTML5 canvas required for auto-treasuring feature
+
+Commits after 0.8.16.16-hd-flvjs-dev
+---
+https://github.com/myfreeer/bilibili-helper/compare/0.8.16.16-hd-flvjs-dev...hd-flv-js
+
+0.8.16.16-hd-flvjs-dev
+---
+- [general] move to flv.js [`88118c`](https://github.com/myfreeer/bilibili-helper/commit/88118cf35614877036563f2b4ffaaba4e88ba7c8) [`8d3aa6`](https://github.com/myfreeer/bilibili-helper/commit/8d3aa6b55efb778f342a3a1d0715404b70df3e2a)
+- [flv] faster load [`5b79d0`](https://github.com/myfreeer/bilibili-helper/commit/5b79d09c1a6e3eaf905f773579aba23f0f889942)
+- merge from hd branch [`5b79d0`](https://github.com/myfreeer/bilibili-helper/commit/5b79d09c1a6e3eaf905f773579aba23f0f889942)
+  - Update to jQuery 3.1.1
+  - [background.js] fix fetch credentials
+  - [background.js]refactor getDownloadLink with fetch 
+  - [bilibili_injected.js] bug fix on player switching
+  - [bilibili_injected.js] cache comments to avoid the same comments being loaded again
+  - [ass] use opacity from biliHelper.playerConfig.opacity
+  - [ass] update to tiansh/us-danmaku@e07fb80
+- [ass] use opacity from biliHelper.playerConfig [`65790e`](https://github.com/myfreeer/bilibili-helper/commit/65790e9e9c1a6a379d60e1385f2fc4a4b44752b1)  
+- [html5] switch to lower quality on error [`3fe6e7`](https://github.com/myfreeer/bilibili-helper/commit/3fe6e732ffa1f765a5195cade026ca45eccda521)
+- [html5] minor fix on speed adjustment [`a42c14`](https://github.com/myfreeer/bilibili-helper/commit/a42c140f899c25d579a40fb8db692887bab3bf07)
+
 0.8.16.16-hd-beta:
 ---
 - [bilibili_injected.js] faster user query [`268f24`](https://github.com/myfreeer/bilibili-helper/commit/268f248f936c3130cf9bb2236689202c47128b72) [`5981c7`](https://github.com/myfreeer/bilibili-helper/commit/5981c76e75f306d2650897bdc959191ba47f5459) 
